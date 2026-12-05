@@ -1,0 +1,7 @@
+# Compiled build artifacts (keep data/ and results/ tracked for proof of execution)
+build/
+bin/
+*.o
+__pycache__/
+*.pyc
+/tmp/

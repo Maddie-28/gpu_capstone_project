@@ -1,0 +1,12 @@
+==========================================================
+CUDA Device 0: NVIDIA GeForce RTX 4050 Laptop GPU
+  Compute Capability : 8.9 | SMs: 20 | MaxThreads/Block: 1024
+  Global Memory      : 5821.8 MiB | Shared Mem/Block: 48 KiB
+  CUDA Driver/Runtime: 13.5 / 12.4
+==========================================================
+Unit Test Verification:
+  PSNR (GPU Bilateral vs CPU) : 99.99 dB
+  MAE  (GPU Edge vs CPU)      : 3.2957
+  Edge Density                : 8.68%
+  Mean Luma / StdDev (NPP)    : 124.87 / 60.33
+ALL UNIT TESTS PASSED.
